@@ -1,6 +1,8 @@
-.env
 .git
-vendor
+.env
+.env.*
 node_modules
+vendor
 storage/logs/*
 screenshots
+tests
